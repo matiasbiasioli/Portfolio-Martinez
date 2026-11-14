@@ -168,13 +168,14 @@ ul {
 
 /* Logo / Nombre */
 .nav__logo a {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 1.8rem;
-  font-weight: 300;
-  letter-spacing: 0.18em;
+  font-family: 'Cinzel', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
   text-transform: uppercase;
   color: var(--color-white);
   transition: color 0.3s var(--ease);
+  display: block;
 }
 
 .nav__logo a:hover {
@@ -182,16 +183,14 @@ ul {
 }
 
 .nav__subtitle {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 0.8rem;
   font-weight: 300;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.38em;
   text-transform: uppercase;
   color: var(--color-muted);
+  display: block;
   text-align: center;
-  border-top: 1px solid rgba(255,255,255,0.2);
-  padding-top: 0.3rem;
-  margin-top: 0.2rem;
 }
 
 /* Links principales */

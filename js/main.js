@@ -150,7 +150,7 @@ const translations = {
   es: {
     'nav.name': 'Matías Martinez',
     'nav.projects': 'Portfolio',
-    'nav.bio': 'Sobre mí',
+    'nav.bio': 'About',
     'nav.contact': 'Contacto',
 
     'hero.label': 'Dirección de Arte',
