@@ -821,5 +821,31 @@
     "escena_destacada": "",
     "escenas": [],
     "wip": []
+  },
+  {
+    "id": 32,
+    "categoria": "TV Series",
+    "titulo": "Noa",
+    "director": "Mauro Scandolari",
+    "productora": "FAM contenidos / Yair Dori / Sipur / Swap",
+    "fotografia": "Daniel Hermo",
+    "disenador_produccion": "Matías Martinez",
+    "director_de_arte": "Matías Martinez",
+    "ambientador": "",
+    "año": "2026",
+    "trailer": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "poster": "./images/posters/noa.jpg",
+    "imagen_hero": "./images/portadas/portada-noa.webp",
+    "galeria_escenas": {
+      "carpeta": "noa",
+      "formato": "webp"
+    },
+    "galeria_wip": {
+      "carpeta": "la-senal",
+      "formato": "webp"
+    },
+    "escena_destacada": "",
+    "escenas": [],
+    "wip": []
   }
 ]
