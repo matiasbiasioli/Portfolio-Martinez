@@ -289,7 +289,7 @@
     "año": "2017",
     "trailer": "https://www.youtube.com/embed/DJ1Rhvr99rE",
     "poster": "./images/posters/el-ultimo-traje.jpg",
-    "imagen_hero": "./images/portadas/portada-ultimotraje.jpg",
+    "imagen_hero": "./images/portadas/portada-traje.webp",
     "galeria_escenas": {
       "carpeta": "el-ultimo-traje",
       "formato": "webp"
@@ -367,7 +367,7 @@
     "año": "2021",
     "trailer": "https://www.youtube.com/embed/sLlJzEoWM5c",
     "poster": "./images/posters/la-muerte-no-existe.avif",
-    "imagen_hero": "./images/portadas/portada-muertenoexiste.jpg",
+    "imagen_hero": "./images/portadas/portada-muerte.webp",
     "galeria_escenas": {
       "carpeta": "la-muerte-no-existe-y-el-amor-tampoco",
       "formato": "webp"
@@ -549,7 +549,7 @@
     "año": "2019",
     "trailer": "https://www.youtube.com/embed/Lq2WkUiKHBM",
     "poster": "./images/posters/two-popes.png",
-    "imagen_hero": "./images/portadas/portada-papa.png",
+    "imagen_hero": "./images/portadas/portada-papa.webp",
     "galeria_escenas": {
       "carpeta": "los-dos-papas",
       "formato": "webp"
@@ -575,7 +575,7 @@
     "año": "2015",
     "trailer": "https://www.youtube.com/embed/rxa1BbTnbJA",
     "poster": "./images/posters/un-tango-mas.avif",
-    "imagen_hero": "./images/portadas/portada-tangomas.jpg",
+    "imagen_hero": "./images/portadas/portada-tangomas.webp",
     "galeria_escenas": {
       "carpeta": "un-tango-mas",
       "formato": "webp"
@@ -627,7 +627,7 @@
     "año": "2013",
     "trailer": "https://www.youtube.com/embed/pkkf4nSrVcI",
     "poster": "./images/posters/wakolda-poster.jpg",
-    "imagen_hero": "./images/portadas/portada-wakolda.jpg",
+    "imagen_hero": "./images/portadas/portada-wakolda.webp",
     "galeria_escenas": {
       "carpeta": "wakolda",
       "formato": "webp"
