@@ -159,7 +159,7 @@
     "año": "2018",
     "trailer": "https://www.youtube.com/embed/m_Bkr6FKbhg",
     "poster": "./images/posters/el-amor-menos-pensado.jpg",
-    "imagen_hero": "./images/portadas/portada-amormenospensado.jpg",
+    "imagen_hero": "./images/portadas/portada-amormenospensado.webp",
     "galeria_escenas": {
       "carpeta": "el-amor-menos-pensado",
       "formato": "webp"
@@ -211,7 +211,7 @@
     "año": "2017",
     "trailer": "https://www.youtube.com/embed/-paquLyGxxY",
     "poster": "./images/posters/el-futbol-o-yo.jpg",
-    "imagen_hero": "./images/portadas/portada-futboloyo.jpg",
+    "imagen_hero": "./images/portadas/portada-futboloyo.webp",
     "galeria_escenas": {
       "carpeta": "el-futbol-o-yo",
       "formato": "webp"
@@ -601,7 +601,7 @@
     "año": "2006",
     "trailer": "https://www.youtube.com/embed/dQw4w9WgXcQ",
     "poster": "./images/posters/vientos-de-agua.jpg",
-    "imagen_hero": "./images/portadas/portada-vientos.jpg",
+    "imagen_hero": "./images/portadas/portada-vientos.webp",
     "galeria_escenas": {
       "carpeta": "vientos-de-agua",
       "formato": "webp"
@@ -705,7 +705,7 @@
     "año": "2019",
     "trailer": "https://www.youtube.com/embed/dQw4w9WgXcQ",
     "poster": "./images/posters/papax2.avif",
-    "imagen_hero": "./images/posters/",
+    "imagen_hero": "./images/portadas/portada-papax2.webp",
     "galeria_escenas": {
       "carpeta": "papa-x-2",
       "formato": "webp"
@@ -838,6 +838,32 @@
     "imagen_hero": "./images/portadas/portada-noa.webp",
     "galeria_escenas": {
       "carpeta": "noa",
+      "formato": "webp"
+    },
+    "galeria_wip": {
+      "carpeta": "noa",
+      "formato": "webp"
+    },
+    "escena_destacada": "",
+    "escenas": [],
+    "wip": []
+  },
+  {
+    "id": 33,
+    "categoria": "TV Series",
+    "titulo": "Bicentenario",
+    "director": "",
+    "productora": "",
+    "fotografia": "",
+    "disenador_produccion": "Matías Martinez",
+    "director_de_arte": "Matías Martinez",
+    "ambientador": "",
+    "año": "2026",
+    "trailer": "https://www.youtube.com/embed/",
+    "poster": "./images/posters/bicentenario.webp",
+    "imagen_hero": "./images/portadas/portada-bicentenario.webp",
+    "galeria_escenas": {
+      "carpeta": "bicentenario",
       "formato": "webp"
     },
     "galeria_wip": {
